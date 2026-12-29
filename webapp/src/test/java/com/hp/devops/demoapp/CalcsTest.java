@@ -64,7 +64,7 @@ public class CalcsTest {
 
 	@Test
 	public void always_true_A() {
-		assertTrue(Calcs.alwaysFalse());
+		assertTrue(Calcs.alwaysTrue());
 	}
 
 	@Test
